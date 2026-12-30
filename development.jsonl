@@ -1,0 +1,50 @@
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 1, "excerpt": "# Where should a Brownian particle slow down?"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 31, "excerpt": "# Results for review"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 33, "excerpt": "**Theorem 1.** For all sufficiently large $M$, $A(M)=B(M)$. In this range any optimizer agrees almost everywhere, up to translation, with a single $b_{M,L}$, and the optimizing width is unique. As $M\\to\\infty$,"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 39, "excerpt": "**Theorem 2.** At $M=4$, $B(4)=1$ and a smooth admissible drift gives $D>1.00002$. Thus the ratio between the best single interval and the unrestricted optimum is strictly below one there."}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 43, "excerpt": "            D(b)\\le V\\,\\frac{\\cosh F+2}{3\\sinh F}. \\tag{1}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 53, "excerpt": "# 1. An accumulated drift coordinate"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 62, "excerpt": "                V=1/T,\\qquad D=\\frac{\\int_0^1 p^2q\\,dx}{T^3}. \\tag{2}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 90, "excerpt": "                        T=E(h),\\qquad D=Q(h)/T^3 . \\tag{3}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 99, "excerpt": "# 2. Comparison with one concentrated source"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 113, "excerpt": " \\end{aligned} \\tag{4}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 132, "excerpt": " \\end{aligned} \\tag{5}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 163, "excerpt": "# 3. Proof of Theorem 1"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 174, "excerpt": " \\end{aligned} \\tag{6}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 183, "excerpt": " K(v)\\le K(v_*)+2G(0)(L^2-L_*^2). \\tag{7}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 211, "excerpt": "                 L=o(1),\\quad E/a\\to2,\\quad aF\\to1. \\tag{8}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 247, "excerpt": "# 4. A smooth drift beats every single interval at cap four"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 286, "excerpt": " \\end{aligned} \\tag{9}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 311, "excerpt": " \\end{aligned} \\tag{10}"}
+{"modified_utc": "2026-12-30T01:10:41.415157+00:00", "file": "proof.md", "line": 321, "excerpt": "# 5. What remains and related results"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "verify.py", "line": 9, "excerpt": "def quotient(t, L):"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "verify.py", "line": 32, "excerpt": "def margin(pieces):"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "verify.py", "line": 44, "excerpt": "def smooth():"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "verify.py", "line": 48, "excerpt": "    assert (1 - (1 + q) * d) / F > arb(1) / 4"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "verify.py", "line": 54, "excerpt": "def check(pieces, epsilon, enhancement):"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 10, "excerpt": "# F^2=t. Positive Taylor sums through degree 17 in t"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 28, "excerpt": "assert min(bc) > Q(1, 100)"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 29, "excerpt": "# Error in the coefficient l1 norm at x=1. Division by x^2 and by (1-x)^2"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 30, "excerpt": "# is avoided by the algebra below."}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 46, "excerpt": "assert all(e[0] >= 1 and e[1] >= 2 for e, c in poly.terms())"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 47, "excerpt": "# Bounds on the partial derivatives of S^3 * a3/(t*y^2), with"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 48, "excerpt": "# U=(P-S)/(t*S), V=(1-S)/(t*S). Variables S, dP=(P-1)/t,dS=(S-1)/t."}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 59, "excerpt": "assert err < 10**9"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 61, "excerpt": "# All three positive series have values below 8 and neglected tails below 10^-18."}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 63, "excerpt": "    assert p.subs(x, 1) < s.Rational(79, 10)"}
+{"modified_utc": "2026-12-30T01:09:48.422626+00:00", "file": "direct.py", "line": 64, "excerpt": "assert Q(4 * 16**18, factorial(36)) < Q(1, 10**18)"}
+{"modified_utc": "2026-12-30T01:11:17.283839+00:00", "file": "algebra.py", "line": 18, "excerpt": "assert s.rem(gap - res, z**2 - v**2 + m**2, z) == 0"}
+{"modified_utc": "2026-12-30T01:11:17.283839+00:00", "file": "algebra.py", "line": 29, "excerpt": "    assert s.simplify(f.diff(H) - g) == 0"}
+{"modified_utc": "2026-12-30T01:11:17.283839+00:00", "file": "algebra.py", "line": 30, "excerpt": "    assert s.simplify(f.diff(m).subs(E, e0) - a) == 0"}
+{"modified_utc": "2026-12-30T01:11:17.283839+00:00", "file": "algebra.py", "line": 51, "excerpt": "assert (N - N2).subs(t, 4 * J * (J - R)).expand() == 0"}
+{"modified_utc": "2026-12-30T01:11:17.283839+00:00", "file": "algebra.py", "line": 56, "excerpt": "    assert g.subs({u: 0, y: 2}) == s.Rational(a, 81)"}
+{"modified_utc": "2026-12-30T01:11:17.283839+00:00", "file": "algebra.py", "line": 57, "excerpt": "assert f.diff(y, 2).subs({u: 0, y: 2}) < 0"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 1, "excerpt": "1024 intervals certify reduced gap > 1/100"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 2, "excerpt": "smooth D [1.000022841822332 +/- 1.29e-16]"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 3, "excerpt": "rejected four invalid or uncertified comparisons"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 4, "excerpt": "Bernstein degree 104 minimum coefficient 0.08333333333333333"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 5, "excerpt": "sum of derivative bounds below 10^9"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 6, "excerpt": "direct physical-coordinate formula certifies a strictly positive reduced gap"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 7, "excerpt": "quartic remainder and constrained derivatives exact"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 8, "excerpt": "independent slot formulas agree"}
+{"modified_utc": "2026-12-30T01:11:18.244830+00:00", "file": "output.txt", "line": 9, "excerpt": "scaled maximum 4/81 and square-root coefficient 8/81"}

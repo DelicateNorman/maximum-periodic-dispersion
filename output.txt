@@ -1,0 +1,9 @@
+1024 intervals certify reduced gap > 1/100
+smooth D [1.000022841822332 +/- 1.29e-16]
+rejected four invalid or uncertified comparisons
+Bernstein degree 104 minimum coefficient 0.08333333333333333
+sum of derivative bounds below 10^9
+direct physical-coordinate formula certifies a strictly positive reduced gap
+quartic remainder and constrained derivatives exact
+independent slot formulas agree
+scaled maximum 4/81 and square-root coefficient 8/81
